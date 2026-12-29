@@ -9,5 +9,5 @@
 {"date": "2026-09-17", "test_file": "payment/checkout.spec.ts", "test_title": "should decline insufficient funds", "label": "environment", "why": "Connection refused: the test never reached the app."}
 {"date": "2026-08-10", "test_file": "dispatch/assign.spec.ts", "test_title": "should respect vehicle class", "label": "flaky", "why": "The field moved while the test was filling it, and it passed on retry."}
 {"date": "2026-08-11", "test_file": "payment/checkout.spec.ts", "test_title": "should decline insufficient funds", "label": "flaky", "why": "It could not click and later it could: a page loading problem."}
-{"date": "2026-09-18", "test_file": "booking/search.spec.ts", "test_title": "should return quotes for valid route", "label": "flaky", "why": "The page was slow to load. Least sure label: it did not pass on retry."}
+{"date": "2026-09-18", "test_file": "booking/search.spec.ts", "test_title": "should return quotes for valid route", "label": "environment", "why": "The page never loaded. That night 3 tests could not connect to staging and another one had this same error. Least sure label: it was not retried and we do not know why."}
 {"date": "2026-08-17", "test_file": "dispatch/notify.spec.ts", "test_title": "should send assignment SMS", "label": "real_bug", "why": "The API answered 500 and there was no retry that passed."}
