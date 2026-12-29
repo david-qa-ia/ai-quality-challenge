@@ -1,0 +1,21 @@
+name: eval
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Eval, offline and with fixed seeds
+        run: python evals/run_eval.py
+      - name: The command must work
+        run: python -m triage run fixtures/history/2026-09-18.json --seed 42

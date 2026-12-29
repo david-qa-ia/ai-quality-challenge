@@ -1,0 +1,13 @@
+{"date": "2026-09-18", "test_file": "payment/checkout.spec.ts", "test_title": "should capture card payment", "label": "real_bug", "why": "Got 500 when charging, and IT-3471 confirms a real bug in this same test."}
+{"date": "2026-09-17", "test_file": "payment/checkout.spec.ts", "test_title": "should capture card payment", "label": "real_bug", "why": "The app answered false instead of true, with no pass on retry."}
+{"date": "2026-08-12", "test_file": "booking/quote.spec.ts", "test_title": "should apply corporate rate card", "label": "flaky", "why": "It was still 'pending', probably loading, and passed on retry."}
+{"date": "2026-08-18", "test_file": "portal/login.spec.ts", "test_title": "should authenticate VIP account", "label": "real_bug", "why": "The app answered false instead of true, with no pass on retry."}
+{"date": "2026-08-26", "test_file": "payment/refund.spec.ts", "test_title": "should issue partial refund", "label": "flaky", "why": "It was still 'pending', probably loading, and passed on retry."}
+{"date": "2026-09-18", "test_file": "portal/profile.spec.ts", "test_title": "should save billing address", "label": "real_bug", "why": "It answered false directly, it was not waiting for anything."}
+{"date": "2026-08-10", "test_file": "portal/login.spec.ts", "test_title": "should reject expired token", "label": "environment", "why": "Connection refused: the test never reached the app."}
+{"date": "2026-08-10", "test_file": "dispatch/assign.spec.ts", "test_title": "should assign nearest chauffeur", "label": "environment", "why": "Connection refused: the test never reached the app."}
+{"date": "2026-09-17", "test_file": "payment/checkout.spec.ts", "test_title": "should decline insufficient funds", "label": "environment", "why": "Connection refused: the test never reached the app."}
+{"date": "2026-08-10", "test_file": "dispatch/assign.spec.ts", "test_title": "should respect vehicle class", "label": "flaky", "why": "The field moved while the test was filling it, and it passed on retry."}
+{"date": "2026-08-11", "test_file": "payment/checkout.spec.ts", "test_title": "should decline insufficient funds", "label": "flaky", "why": "It could not click and later it could: a page loading problem."}
+{"date": "2026-09-18", "test_file": "booking/search.spec.ts", "test_title": "should return quotes for valid route", "label": "flaky", "why": "The page was slow to load. Least sure label: it did not pass on retry."}
+{"date": "2026-08-17", "test_file": "dispatch/notify.spec.ts", "test_title": "should send assignment SMS", "label": "real_bug", "why": "The API answered 500 and there was no retry that passed."}
